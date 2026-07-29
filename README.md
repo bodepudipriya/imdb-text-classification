@@ -21,6 +21,7 @@ TF-IDF Vectorizer with Logistic Regression
 ## Files
 
 - `imdb_text_classification.ipynb`
+- Dataset: IMDb Dataset of 50K Movie Reviews, attached separately on Kaggle because the CSV is too large for GitHub web upload.
 - `IMDB Dataset.csv`
 
 ## Tools Used
